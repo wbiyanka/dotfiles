@@ -1,0 +1,22 @@
+# Org-mode
+*~
+.#*
+\#*\#
+*.org_archive
+.org-id-locations
+org-clock-save.el
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Desktop.ini
+Thumbs.db
+ehthumbs.db
+$RECYCLE.BIN/
+*.lnk

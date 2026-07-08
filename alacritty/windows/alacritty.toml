@@ -1,0 +1,17 @@
+[window]
+opacity = 0.9
+padding = { x = 10, y = 10 }
+
+[font]
+size = 10.0
+normal = { family = "CaskaydiaCove Nerd Font" }
+
+[colors.primary]
+background = "#1e1e2e"
+foreground = "#cdd6f4"
+
+[terminal]
+shell = { program = "powershell.exe" }
+
+[general]
+working_directory = "C:\\Users\\HP"
