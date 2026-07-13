@@ -92,10 +92,10 @@
 ;; inbox.org / work.org / diary.org don't need to exist yet --
 ;; org-capture will create them on first use.
 (setq org-agenda-files
-      '("C:/Users/HP/Documents/Org/organizer/projects.org"
-	"C:/Users/HP/Documents/Org/organizer/inbox.org"
-	"C:/Users/HP/Documents/Org/organizer/work.org"
-	"C:/Users/HP/Documents/Org/organizer/learning.org"))
+      '("C:/Users/HP/Documents/Org/organizer/projects/"
+        "C:/Users/HP/Documents/Org/organizer/inbox.org"
+        "C:/Users/HP/Documents/Org/organizer/work.org"
+        "C:/Users/HP/Documents/Org/organizer/learning.org"))
 
 ;; ============================================================
 ;; TODO KEYWORDS (GTD workflow, per cachestocaches.com/Bernt Hansen)
@@ -112,8 +112,8 @@
 ;; DONE      - complete
 ;; CANCELLED - abandoned (prompts for a note via the @ flag)
 (setq org-todo-keywords
-            '((sequence "TODO(t)" "NEXT(n)" "WAITING(w@)" "INACTIVE(i)" "MEETING(m)"
-			                  "|" "DONE(d)" "CANCELLED(c@)")))
+      '((sequence "TODO(t)" "NEXT(n)" "WAITING(w@)" "INACTIVE(i)" "MEETING(m)"
+		  "|" "DONE(d)" "CANCELLED(c@)")))
 
 (setq org-todo-keyword-faces
             '(("TODO"      . "#e06c75")

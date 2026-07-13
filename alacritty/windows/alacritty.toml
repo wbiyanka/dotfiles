@@ -11,7 +11,7 @@ background = "#1e1e2e"
 foreground = "#cdd6f4"
 
 [terminal]
-shell = { program = "powershell.exe" }
+shell = { program = "C:\\Program Files\\PowerShell\\7\\pwsh.exe" }
 
 [general]
 working_directory = "C:\\Users\\HP"

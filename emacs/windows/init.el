@@ -40,6 +40,9 @@
 (add-to-list 'package-archives '("gnu"   . "https://elpa.gnu.org/packages/") t)
 (package-initialize)
 
+(add-to-list 'load-path (expand-file-name "site-lisp/k-agenda" user-emacs-directory))
+(require 'k-agenda)
+
 ;; ============================================================
 ;; LOAD CONFIG FILES
 ;; ============================================================
@@ -53,7 +56,11 @@
 (load (concat (getenv "APPDATA") "/.emacs.d/config/projects-config.el"))
 (load (concat (getenv "APPDATA") "/.emacs.d/config/editing-config.el"))
 (load (concat (getenv "APPDATA") "/.emacs.d/config/agenda-config.el"))
+;;(load (concat (getenv "APPDATA") "/.emacs.d/config/k-agenda-config.el")
 (load (concat (getenv "APPDATA") "/.emacs.d/config/keybindings-config.el"))
+
+(global-set-key (kbd "C-c K") #'k-agenda-open)
+(setq k-agenda-references-dir "C:/Users/HP/Documents/Org/organizer/references/")
 
 (custom-set-variables
  ;; custom-set-variables was added by Custom.
